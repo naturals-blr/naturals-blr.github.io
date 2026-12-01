@@ -1,5 +1,18 @@
 [
   {
+    "store_id": "N45",
+    "store_name": "Nagavara",
+    "stars": "5",
+    "customer_name": "Elina Mohanty",
+    "review_comments": "",
+    "show_it_in_website": "Yes",
+    "date_posted": "2026-12-01",
+    "review_id": "AbFvOql6koZCkWd6RjtOMDzNLJiyjK7Qe5ZTjogFeCT8wFLqmw7txfCkb7_q7pCADPvacZGD9ve9AA",
+    "Stars": 5,
+    "response": "Dear Elina, Thank you for your wonderful 5-star rating! We are so pleased you enjoyed your visit and we look forward to welcoming you back to the best unisex salon in Nagavara very soon. Your Pampering Partners @ Naturals Nagavara",
+    "response_date": "2026-12-01"
+  },
+  {
     "store_id": "N78",
     "store_name": "JP Nagar 5th Phase",
     "stars": "5",
@@ -4957,7 +4970,7 @@
     "store_name": "Frazer Town",
     "stars": "5",
     "customer_name": "harish shravan",
-    "review_comments": "Good service from Sameer. Will recommend",
+    "review_comments": "Good service from Anas. Will recommend",
     "show_it_in_website": "Yes",
     "date_posted": "2026-09-12",
     "review_id": "AbFvOqnf5RbqbVxYRYnHEAcvmJeAZdJMhWDuAPVNMeQJGXbpAmU6i3KJ7rusaNbTw1jG3Xk3j7e2gg",
@@ -18354,32 +18367,6 @@
     "Stars": 5,
     "response": "Your feedback made our day, zaina fathima. We’re glad you felt well looked after. Hope we get to welcome you back again soon. Thank you!",
     "response_date": "2026-04-08"
-  },
-  {
-    "store_id": "N78",
-    "store_name": "JP Nagar 5th Phase",
-    "stars": "5",
-    "customer_name": "SHAVEJ MALIK",
-    "review_comments": "(Translated by Google) You have done a very cute cutting, I liked it.  (Original) Bhot pyari cutting kri hai , mujhe pasand aayi",
-    "show_it_in_website": "Yes",
-    "date_posted": "2026-04-01",
-    "review_id": "AbFvOqmmGq1OKfKPpPufiecmZ7BRoyr4cK5sg1UojBxeeIVBcn8R6BgOEWtPgSHDsxHcHYyTzPlZqg",
-    "Stars": 5,
-    "response": "So happy to know you enjoyed your visit. Your support means a lot to us. We look forward to your next visit. Thank you!",
-    "response_date": "2026-04-08"
-  },
-  {
-    "store_id": "N78",
-    "store_name": "JP Nagar 5th Phase",
-    "stars": "5",
-    "customer_name": "lavish malik",
-    "review_comments": "Best hair cut best service Mohd moin",
-    "show_it_in_website": "Yes",
-    "date_posted": "2026-04-01",
-    "review_id": "AbFvOqmrV0hsygkVU0SCj-8rRbBt_LJWOphxDpjNErzYR0W5JekMHUy_GTHWvgZhPzXZt2s5cpRD7g",
-    "Stars": 5,
-    "response": "Lavish, we're thrilled you loved your experience! We’re delighted you had a great experience. We’re happy we could meet your expectations. Looking forward to your next time with us. Thank you!  Thank you, Team Naturals JP Nagar 5th Phase",
-    "response_date": "2026-04-01"
   },
   {
     "store_id": "N43",
