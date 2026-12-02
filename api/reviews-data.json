@@ -39,6 +39,32 @@
     "response_date": "2026-12-02"
   },
   {
+    "store_id": "N05",
+    "store_name": "Frazer Town",
+    "stars": "4",
+    "customer_name": "Sanjana Satish",
+    "review_comments": "Sanjana and radha service was great and pedicure was done too good",
+    "show_it_in_website": "Yes",
+    "date_posted": "2026-12-02",
+    "review_id": "AbFvOqmtTmfh5HHi0fsA_M5b_HatGJmnr9cozlkZB_Y6WzdrR0k3UFGzG3WZxLsuSscQ1Y95_2xuUg",
+    "Stars": 4,
+    "response": "Dear Sanjana Satish, Thanks for your review ! We are very happy to know you've been statisfied with your experience at Naturals The entire team wishes you a great day !",
+    "response_date": "2026-12-02"
+  },
+  {
+    "store_id": "N05",
+    "store_name": "Frazer Town",
+    "stars": "5",
+    "customer_name": "Umair Mohammed",
+    "review_comments": "Great service by Anas, he was so polite , humble and took such good care of me during my session",
+    "show_it_in_website": "Yes",
+    "date_posted": "2026-12-02",
+    "review_id": "AbFvOqkSB3Vz5JfdgttkUttk1sGvGk81ZNKTttHSse2aU_KsE_Fupn3Cune_zlnRZJf24liS4yFWCQ",
+    "Stars": 5,
+    "response": "Dear Umair, We are absolutely thrilled to hear that Anas took such wonderful care of you during your visit, embodying our commitment to being the best unisex salon in Frazer Town. Our team always strives to provide genuinely warm and attentive service, and it is a delight to know this made your session special. We look forward to welcoming you back for another flawless experience very soon! Your Everyday Beauty Partners, Naturals Frazer Town",
+    "response_date": "2026-12-02"
+  },
+  {
     "store_id": "N45",
     "store_name": "Nagavara",
     "stars": "5",
@@ -325,19 +351,6 @@
     "response_date": "2026-11-28"
   },
   {
-    "store_id": "N78",
-    "store_name": "JP Nagar 5th Phase",
-    "stars": "5",
-    "customer_name": "Javed Salmani",
-    "review_comments": "Nice Work.",
-    "show_it_in_website": "Yes",
-    "date_posted": "2026-11-28",
-    "review_id": "AbFvOqllb0J0iw7wS0yt5oj2eyknKVos-x33lakWSolpRZsDINj_DFwPssFEfWMx1ZQU9MLqiun3jw",
-    "Stars": 5,
-    "response": "Dear Javed, We are absolutely delighted to hear you enjoyed your experience with us. It is always our pleasure to provide the finest service at Naturals JP Nagar 5th Phase, truly making us a top-rated salon near JP Nagar 5th Phase. The Self-Care Crew at Naturals JP Nagar 5th Phase",
-    "response_date": "2026-11-28"
-  },
-  {
     "store_id": "N45",
     "store_name": "Nagavara",
     "stars": "5",
@@ -468,19 +481,6 @@
     "response_date": "2026-11-27"
   },
   {
-    "store_id": "N78",
-    "store_name": "JP Nagar 5th Phase",
-    "stars": "5",
-    "customer_name": "Dhiraj Limbu",
-    "review_comments": "Had a nice haircut by Prashant and. It was really good experience. .... Thank you Prashant",
-    "show_it_in_website": "Yes",
-    "date_posted": "2026-11-25",
-    "review_id": "AbFvOql38az5G2Qonf4wy8v8Fmmhc90sN5ZL_xConNEoxF-wfQeU9khOA1vAiEjRWfzoeuFeHOg83w",
-    "Stars": 5,
-    "response": "Dear Dhiraj, We are absolutely delighted to hear you had such a wonderful experience with Prashant and his expert hair styling at Naturals JP Nagar 5th Phase. It's always our pleasure to deliver perfection in every service. Your Hair & Beauty Crew at Naturals JP Nagar 5th Phase",
-    "response_date": "2026-11-25"
-  },
-  {
     "store_id": "N45",
     "store_name": "Nagavara",
     "stars": "5",
@@ -570,19 +570,6 @@
     "Stars": 5,
     "response": "Dear Neeraja, We are absolutely delighted to hear that Thyagaraju provided you with such an excellent haircut! Our team of expert hair styling professionals at Naturals Nagavara is committed to ensuring every visit is nothing short of five-star perfection. The Self-Care Crew at Naturals Nagavara",
     "response_date": "2026-11-25"
-  },
-  {
-    "store_id": "N78",
-    "store_name": "JP Nagar 5th Phase",
-    "stars": "5",
-    "customer_name": "Alfaaz Writes",
-    "review_comments": "Moin is very perfect in his work. I will definitely come to take services from him",
-    "show_it_in_website": "Yes",
-    "date_posted": "2026-11-24",
-    "review_id": "AbFvOqnClKJ9oqDeAxXBKUo141oh22zHgdKCURNHXuxloSCsCP9vpCh0t3pZ9IkqzYsPLx5k6t21",
-    "Stars": 5,
-    "response": "Dear Alfaaz, We are absolutely delighted to hear of your wonderful experience with Moin, whose dedication to perfection truly shines through. Our team at Naturals JP Nagar 5th Phase looks forward to welcoming you back for another exceptional visit soon. Your Personal Stylists @ Naturals JP Nagar 5th Phase",
-    "response_date": "2026-11-24"
   },
   {
     "store_id": "N45",
@@ -705,19 +692,6 @@
     "store_id": "N78",
     "store_name": "JP Nagar 5th Phase",
     "stars": "5",
-    "customer_name": "Fardeen Khan",
-    "review_comments": "Nice Service",
-    "show_it_in_website": "Yes",
-    "date_posted": "2026-11-23",
-    "review_id": "AbFvOqnilsPC1ta1EsIaOQB5t1d6sOR5qgstqIBoKnFBy8FrAtEYfcC6MmcssJSu60JcgaJq6GW_gw",
-    "Stars": 5,
-    "response": "Dear Fardeen, We are absolutely delighted to hear you had a pleasant experience with us at Naturals JP Nagar 5th Phase. Our team strives to provide the best unisex salon in JP Nagar 5th Phase, and your kind words truly affirm our dedication to 5-star service. The Elite Style Team, Naturals JP Nagar 5th Phase",
-    "response_date": "2026-11-23"
-  },
-  {
-    "store_id": "N78",
-    "store_name": "JP Nagar 5th Phase",
-    "stars": "5",
     "customer_name": "sathvik nayak",
     "review_comments": "Shout out to Prashant , very patient and skilled person.",
     "show_it_in_website": "Yes",
@@ -790,19 +764,6 @@
     "review_id": "AbFvOqlefDvd9Jic9i9rgjjovSgoxhuY3P1t2KKMRLjPUWJ6ObYlngJQbQrpW0v9ShlGbVP3cUfq",
     "Stars": 5,
     "response": "Dear K, We are absolutely delighted to hear that Radha provided you with such wonderful service and left you feeling so good! Our team at Naturals Ayyappa Nagar is dedicated to ensuring every visit is a truly 5-star experience. Your Personal Glow Team, Naturals Ayyappa Nagar",
-    "response_date": "2026-11-22"
-  },
-  {
-    "store_id": "N78",
-    "store_name": "JP Nagar 5th Phase",
-    "stars": "5",
-    "customer_name": "Jerry Jerry",
-    "review_comments": "Done facial  by sonam   it  was really good. Definately visiting again.",
-    "show_it_in_website": "Yes",
-    "date_posted": "2026-11-22",
-    "review_id": "AbFvOqnYuwaPJLy7rdO8T3QhG0r8M3NtCSdu4gdURI8p8VvkMnIgTItqUoSsnAgzZE-Jr82xSIid",
-    "Stars": 5,
-    "response": "Dear Jerry, We are absolutely delighted to hear that Sonam provided you with such a wonderful facial experience, reflecting our dedication to professional skin care. It brings us immense joy to know you'll be visiting us again soon. The Elite Style Team, Naturals JP Nagar 5th Phase",
     "response_date": "2026-11-22"
   },
   {
@@ -18757,19 +18718,6 @@
     "Stars": 5,
     "response": "Really appreciate you taking the time to share this. Your support means a lot to us. We look forward to welcoming you again. Thank you!",
     "response_date": "2026-04-08"
-  },
-  {
-    "store_id": "N78",
-    "store_name": "JP Nagar 5th Phase",
-    "stars": "5",
-    "customer_name": "Moin Salmani",
-    "review_comments": "I like the professional experience and style of doing fade and style of hair. Mohd Moin",
-    "show_it_in_website": "Yes",
-    "date_posted": "2026-03-26",
-    "review_id": "AbFvOqnliLDvDjDq4cX4DjsXzriNmNpCXz3l-3rPclcuNIfkErk7n-MnCNvbglTfH6bBNhRfxPqjDQ",
-    "Stars": 5,
-    "response": "Hello Moin! Your feedback made our day. Our team will be thrilled to hear this. We’ll be happy to have you back soon. Thank you!  Warm wishes, Naturals JP Nagar 5th Phase",
-    "response_date": "2026-03-27"
   },
   {
     "store_id": "N43",
