@@ -1,5 +1,57 @@
 [
   {
+    "store_id": "N45",
+    "store_name": "Nagavara",
+    "stars": "4",
+    "customer_name": "Varun Desai",
+    "review_comments": "Mahran gave a good service.",
+    "show_it_in_website": "Yes",
+    "date_posted": "2026-12-09",
+    "review_id": "AbFvOqmNlO5sSswVgVd_yvwdf_Ey5gXtR6LAdTaACf-6ZvVy9tgGUg7ocl3UjCw6nsCnta8qhUn8_A",
+    "Stars": 4,
+    "response": "Dear Varun, Our team at Naturals Nagavara is thrilled to hear that Mahran provided you with such a wonderful experience, helping us maintain our reputation as the best unisex salon in Nagavara. We look forward to welcoming you back for another exceptional visit soon. Naturals Nagavara — Your Dedicated Luxury Stylists",
+    "response_date": "2026-12-09"
+  },
+  {
+    "store_id": "N36",
+    "store_name": "Ayyappa Nagar",
+    "stars": "5",
+    "customer_name": "Manisha Bayyana",
+    "review_comments": "Had a good experience, Radha did a very good job and friendly as well. She has suggested based on hair type.",
+    "show_it_in_website": "Yes",
+    "date_posted": "2026-12-09",
+    "review_id": "AbFvOqkmFGyThveSAISXHqOznyRrU-ZV-FaWAnilOVmPGJw4xqyhR8RgafnGgtWYrXVNx5yo1y7zRQ",
+    "Stars": 5,
+    "response": "Dear Manisha, We are thrilled to hear that Radha provided you with such a wonderful experience at our premium hair salon in Ayyappa Nagar, offering personalized suggestions tailored just for your hair type. Our team takes immense pride in delivering expert hair styling, and we cannot wait to welcome you back for your next luxurious visit.  The Creative Hands at Naturals Ayyappa Nagar",
+    "response_date": "2026-12-09"
+  },
+  {
+    "store_id": "N05",
+    "store_name": "Frazer Town",
+    "stars": "5",
+    "customer_name": "Nida Fathima",
+    "review_comments": "",
+    "show_it_in_website": "Yes",
+    "date_posted": "2026-12-09",
+    "review_id": "AbFvOqnzZ8YI1pbmjGz9u4czZ9NN1UY6WGkBViVjUv9V1FsNmNC0TYtnF7DTj-Clfj9WEYB0_pYCgA",
+    "Stars": 5,
+    "response": "Dear Nida, Thank you for choosing Naturals Frazer Town to be your preferred beauty destination; we are delighted to be known as the best unisex salon in Frazer Town. Our team looks forward to welcoming you back for another exquisite experience very soon. Naturals Frazer Town Beauty Desk",
+    "response_date": "2026-12-09"
+  },
+  {
+    "store_id": "N43",
+    "store_name": "Hennur",
+    "stars": "5",
+    "customer_name": "Srujana Sai",
+    "review_comments": "Very good service by pramila garu she is the enst plz do consider  by priority",
+    "show_it_in_website": "Yes",
+    "date_posted": "2026-12-09",
+    "review_id": "AbFvOqkx1nW5CXCAZ5uuhXryUn28CFeOzBVZBzZJNiqcbxatz9v-WZEfJ1j1X-YvtNXlr-QVqmLH",
+    "Stars": 5,
+    "response": "Dear Srujana, We are absolutely thrilled to hear about your wonderful experience and deeply appreciate you highlighting Pramila's exceptional care. It is always our priority to deliver the kind of excellence that makes us known as the best unisex salon in Hennur.  Your Everyday Beauty Partners, Naturals Hennur",
+    "response_date": "2026-12-09"
+  },
+  {
     "store_id": "N36",
     "store_name": "Ayyappa Nagar",
     "stars": "5",
