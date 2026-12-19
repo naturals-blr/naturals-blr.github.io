@@ -1,18 +1,5 @@
 [
   {
-    "store_id": "N45",
-    "store_name": "Nagavara",
-    "stars": "5",
-    "customer_name": "Rani Dasar",
-    "review_comments": "",
-    "show_it_in_website": "Yes",
-    "date_posted": "2026-12-17",
-    "review_id": "AbFvOqn-H7T5SHzmiF5D2XF17-ZZwv--vHA5GE0gftRfkYil4SnpvZuK7q6a3KRKJP2Q713cZFi-Lg",
-    "Stars": 5,
-    "response": "Dear Rani, Thank you for taking the time to award us a 5-star rating and for choosing Naturals Nagavara as your preferred beauty destination. Our team takes immense pride in being recognized as the best unisex salon in Nagavara, and we look forward to pampering you again soon.  The Self-Care Crew at Naturals Nagavara",
-    "response_date": "2026-12-18"
-  },
-  {
     "store_id": "N36",
     "store_name": "Ayyappa Nagar",
     "stars": "5",
@@ -1183,19 +1170,6 @@
     "response_date": "2026-11-25"
   },
   {
-    "store_id": "N45",
-    "store_name": "Nagavara",
-    "stars": "5",
-    "customer_name": "Sushanth Kumar D",
-    "review_comments": "Tyagaraj did a good job, and service was nice",
-    "show_it_in_website": "Yes",
-    "date_posted": "2026-11-25",
-    "review_id": "AbFvOqkdFWyCaKYuYV9o6y6YcBd0pk555svR6LfDNfeCucG5ZH3l8qxDUrKVgjGSq5v5mhH5Pj8v",
-    "Stars": 5,
-    "response": "Dear Sushanth, We are absolutely delighted to hear that Thyagaraj provided you with such a wonderful experience at Naturals Nagavara. Our team strives to ensure every visit is nothing short of exceptional, affirming our commitment as the best unisex salon in Nagavara. Your Premium Grooming Experts @ Naturals Nagavara",
-    "response_date": "2026-11-25"
-  },
-  {
     "store_id": "N05",
     "store_name": "Frazer Town",
     "stars": "5",
@@ -1219,6 +1193,19 @@
     "review_id": "AbFvOql6uVj_IN1XcDZlN7iIdDAjYGgzEbUuj6okuTznt9smKS994tC9AvHFK0Xsf-G5v_V1GTwJuQ",
     "Stars": 5,
     "response": "Dear Neeraja, We are absolutely delighted to hear that Thyagaraju provided you with such an excellent haircut! Our team of expert hair styling professionals at Naturals Nagavara is committed to ensuring every visit is nothing short of five-star perfection. The Self-Care Crew at Naturals Nagavara",
+    "response_date": "2026-11-25"
+  },
+  {
+    "store_id": "N45",
+    "store_name": "Nagavara",
+    "stars": "5",
+    "customer_name": "Sushanth Kumar D",
+    "review_comments": "Tyagaraj did a good job, and service was nice",
+    "show_it_in_website": "Yes",
+    "date_posted": "2026-11-25",
+    "review_id": "AbFvOqkdFWyCaKYuYV9o6y6YcBd0pk555svR6LfDNfeCucG5ZH3l8qxDUrKVgjGSq5v5mhH5Pj8v",
+    "Stars": 5,
+    "response": "Dear Sushanth, We are absolutely delighted to hear that Thyagaraj provided you with such a wonderful experience at Naturals Nagavara. Our team strives to ensure every visit is nothing short of exceptional, affirming our commitment as the best unisex salon in Nagavara. Your Premium Grooming Experts @ Naturals Nagavara",
     "response_date": "2026-11-25"
   },
   {
