@@ -1,5 +1,57 @@
 [
   {
+    "store_id": "N43",
+    "store_name": "Hennur",
+    "stars": "2",
+    "customer_name": "Karthiga Elangovan",
+    "review_comments": "I have been a regular customer at Naturals, Hennur, but this visit was extremely disappointing.  Initially, I was informed that there was an offer under which a haircut would be complimentary if I opted for a high-end hair spa. One staff member quoted ₹7,000 for the spa. However, while settling the bill, another person quoted ₹4,000. This was already confusing, so I checked the rate card myself and was shocked to find that the maximum listed price for a hair spa was only ₹2,500.  When I questioned the huge discrepancy in pricing, the staff were hesitant and unable to provide a clear explanation. Such a lack of transparency in pricing is unacceptable and makes customers question the credibility of the offers being promoted.  To make matters worse, the hair stylists’ service was also below expectations. Overall, the experience was nowhere close to the standard I have come to expect from Naturals.",
+    "show_it_in_website": "Yes",
+    "date_posted": "2026-12-21",
+    "review_id": "AbFvOqnnVzWwMdaCpGvjVT3uX7CAqDBSFjV7D-p4OeZ8jlr-q-u87dXSgnvfoDSSQWJbkFYhW-faAw",
+    "Stars": 2,
+    "response": "",
+    "response_date": ""
+  },
+  {
+    "store_id": "N45",
+    "store_name": "Nagavara",
+    "stars": "5",
+    "customer_name": "b.veera kalyani",
+    "review_comments": "Shika given good facial and good service",
+    "show_it_in_website": "Yes",
+    "date_posted": "2026-12-21",
+    "review_id": "AbFvOqnHhrpH5BXM9XqrCzFQLa_fUBjwKc_EwFfZY6jHu0mrwTbmK-htEdabGLhm_gK-XwukiINccQ",
+    "Stars": 5,
+    "response": "Dear B.veera, We are absolutely thrilled to hear that Shika delivered such a wonderful facial during your visit, as our team takes immense pride in providing rejuvenating facials that leave you glowing ✨. Thank you for your glowing five-star review, and we look forward to welcoming you back soon for more pampering! Naturals Nagavara Management & Stylists",
+    "response_date": "2026-12-21"
+  },
+  {
+    "store_id": "N78",
+    "store_name": "JP Nagar 5th Phase",
+    "stars": "5",
+    "customer_name": "Chandrika Appannaik",
+    "review_comments": "Got hair services. Global highlight and hair cut. The service was very professional, hair stylist Mr Mahesh gave good input on hair care and helped to put on right colour for highlights.",
+    "show_it_in_website": "Yes",
+    "date_posted": "2026-12-21",
+    "review_id": "AbFvOqlMoQuunZWaSW30zH3GXWobHCrXuhNmJ8F4feql8cpTRiNtbBX14yQQDbiQb7oJYOlhQiSj0g",
+    "Stars": 5,
+    "response": "Dear Chandrika, We are absolutely thrilled to hear that Mahesh and our team provided you with such an exceptional experience as your expert hair styling destination in JP Nagar 5th Phase. Our artisans take immense pride in tailoring every global highlight and cut to perfection, and it is wonderful to know his expert care recommendations hit the mark. We look forward to welcoming you back for your next touch of luxury. The Master Stylists at Naturals JP Nagar 5th Phase",
+    "response_date": "2026-12-21"
+  },
+  {
+    "store_id": "N36",
+    "store_name": "Ayyappa Nagar",
+    "stars": "5",
+    "customer_name": "Piyush Eklavya",
+    "review_comments": "Really good haircut, done by Ali.",
+    "show_it_in_website": "Yes",
+    "date_posted": "2026-12-21",
+    "review_id": "AbFvOqkCJua9JA2Xp_484heTYjw8LyD7QptyuCfeOR8MbmrpQWxmUq3MPVrcWP8or2wXucC5Z5F74w",
+    "Stars": 5,
+    "response": "Dear Piyush, We are absolutely thrilled to know you love your new haircut by Ali, reflecting our commitment to expert hair styling as a premium hair salon in Ayyappa Nagar. Our team always strives to deliver perfection, and we cannot wait to welcome you back for your next visit! The Stylists & Care Team at Naturals Ayyappa Nagar",
+    "response_date": "2026-12-21"
+  },
+  {
     "store_id": "N45",
     "store_name": "Nagavara",
     "stars": "5",
