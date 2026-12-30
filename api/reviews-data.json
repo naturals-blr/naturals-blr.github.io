@@ -1,5 +1,57 @@
 [
   {
+    "store_id": "N45",
+    "store_name": "Nagavara",
+    "stars": "5",
+    "customer_name": "Pooja Harsha",
+    "review_comments": "Shikha was so gud and polite done the service great",
+    "show_it_in_website": "Yes",
+    "date_posted": "2026-12-30",
+    "review_id": "AbFvOqlCGQzBi1FfkuBR2tJZOEeILrxWA8exwnwLa3g2xF0fnWEcCn0boB4XRTMsJUu2krhtj5B4yA",
+    "Stars": 5,
+    "response": "Dear Pooja, We are absolutely thrilled to hear that Shikha provided you with such a wonderful and polite experience at Naturals Nagavara! It is always our goal to be known as the best unisex salon in Nagavara, and our entire team looks forward to welcoming you back for another five-star visit soon. ✨ The Stylists & Care Team at Naturals Nagavara",
+    "response_date": "2026-12-30"
+  },
+  {
+    "store_id": "N78",
+    "store_name": "JP Nagar 5th Phase",
+    "stars": "5",
+    "customer_name": "Pooja V Kundapur",
+    "review_comments": "Haircut by Suman,was very nice and detailing was very good.",
+    "show_it_in_website": "Yes",
+    "date_posted": "2026-12-30",
+    "review_id": "AbFvOqnxGm9UhmrjP__qiiUshwNc8SLEoVRiLnkEd1i6Hh2qrMn_pe9awweElb79Sr6ungQxBu6pcQ",
+    "Stars": 5,
+    "response": "Dear Pooja,  We are absolutely thrilled to hear that you love your new haircut by Suman, as our team takes immense pride in delivering expert hair styling. It is always our goal to ensure every detail exceeds your expectations, making us a top-rated salon near JP Nagar 5th Phase.  Your Everyday Beauty Partners, Naturals JP Nagar 5th Phase",
+    "response_date": "2026-12-30"
+  },
+  {
+    "store_id": "N45",
+    "store_name": "Nagavara",
+    "stars": "5",
+    "customer_name": "yashaswini A.B",
+    "review_comments": "Nice haircut by thyagraj, nice service",
+    "show_it_in_website": "Yes",
+    "date_posted": "2026-12-30",
+    "review_id": "AbFvOqkJGyLltiYZRQjuVZpfYDvcEYI90iFszItqz59hdED1tGWJWxsXNvS88eg7ttVAUXtjjyVhKQ",
+    "Stars": 5,
+    "response": "Dear Yashaswini, We are absolutely thrilled to hear that you enjoyed your experience with Thyagaraj, who always strives to deliver expert hair styling befitting a premier hair salon in Nagavara. Our team takes great pride in making every visit a luxurious treat, and we cannot wait to welcome you back for your next pampering session.  Your Pampering Partners @ Naturals Nagavara",
+    "response_date": "2026-12-30"
+  },
+  {
+    "store_id": "N36",
+    "store_name": "Ayyappa Nagar",
+    "stars": "5",
+    "customer_name": "Jeevanalakshmi S",
+    "review_comments": "Arif did the great job. Thanks for the best experience",
+    "show_it_in_website": "Yes",
+    "date_posted": "2026-12-30",
+    "review_id": "AbFvOqnL5LvNTBUWsm4AUU3swuhPngSTJ-vuljGiK4bg5HRLWEAyV8z-mfSzs6D728xuC2KhhHDBNg",
+    "Stars": 5,
+    "response": "Dear Jeevanalakshmi, We are absolutely thrilled to hear that Arif delivered such a wonderful experience during your visit, cementing our reputation as the best unisex salon in Ayyappa Nagar. Our entire team strives for excellence, and we cannot wait to welcome you back for another five-star session soon. Naturals Ayyappa Nagar Guest Relations Team",
+    "response_date": "2026-12-30"
+  },
+  {
     "store_id": "N36",
     "store_name": "Ayyappa Nagar",
     "stars": "5",
