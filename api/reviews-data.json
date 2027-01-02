@@ -1,5 +1,44 @@
 [
   {
+    "store_id": "N45",
+    "store_name": "Nagavara",
+    "stars": "5",
+    "customer_name": "Byreddy Reddy",
+    "review_comments": "Good",
+    "show_it_in_website": "Yes",
+    "date_posted": "2027-01-01",
+    "review_id": "AbFvOqkvtB6Ph-n4mT3P9AYgtaZxCjLApONrJXERVh_lGNDBwi5rGxFs_1j_2PtB0Vb1mYMPLj14jQ",
+    "Stars": 5,
+    "response": "Dear Byreddy, Thank you for your wonderful review; we are delighted to be known as the best unisex salon in Nagavara! Our team always strives to deliver nothing short of 5-star excellence for every visit.  With love and style, Team Naturals Nagavara",
+    "response_date": "2027-01-01"
+  },
+  {
+    "store_id": "N36",
+    "store_name": "Ayyappa Nagar",
+    "stars": "5",
+    "customer_name": "Rituparna Mohanty",
+    "review_comments": "The haircut services provided by Arif was really nice. He was really patient with understanding my concerns and implemented the haircut accordingly .",
+    "show_it_in_website": "Yes",
+    "date_posted": "2027-01-01",
+    "review_id": "AbFvOqmDcz9-KxhW_d0SX-ahS4cI1uHWr-mIkDZIfapkPQQ-aw9Rt0sGRzEktThU_IPhnXHZokYAzA",
+    "Stars": 5,
+    "response": "Dear Rituparna, Our team was delighted to read your wonderful feedback about Arif and his dedication to precision as a premium hair salon in Ayyappa Nagar. We always strive to provide a truly bespoke experience, and we cannot wait to welcome you back for your next styling session.  Naturals Ayyappa Nagar Team",
+    "response_date": "2027-01-01"
+  },
+  {
+    "store_id": "N05",
+    "store_name": "Frazer Town",
+    "stars": "1",
+    "customer_name": "Shain Shakeeb",
+    "review_comments": "Naturals is the worst! They cut my bangs veryy shortt, I was geniunely very excited to get a haircut after a long period of time then never expected to be this disappointed I'm never getting a haircut from naturals ever again! My bangs very ruined!",
+    "show_it_in_website": "Yes",
+    "date_posted": "2027-01-01",
+    "review_id": "AbFvOqmLmB4reZExFshpyjJtZw9mS5rF8k4HCcvtdlCJzLcJUR8K2btTekeUUMaBzhWD1lUEod6-0Q",
+    "Stars": 1,
+    "response": "",
+    "response_date": ""
+  },
+  {
     "store_id": "N78",
     "store_name": "JP Nagar 5th Phase",
     "stars": "4",
